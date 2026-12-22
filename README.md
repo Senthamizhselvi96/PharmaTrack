@@ -106,7 +106,7 @@ The default reservation hold duration is configured using `HOLD_MINUTES=120`, re
 | Authentication | JWT |
 | Real-Time Communication | Socket.IO |
 | Location-Based Search | MongoDB Geospatial Queries |
-| Mapping | Interactive map integration, with Google Maps configuration support |
+| Mapping | Interactive map integration,Leaflet/OpenStreetMap|
 | Development Tools | VS Code, Git, GitHub |
 
 ## 🏗️ System Architecture
